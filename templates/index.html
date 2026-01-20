@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Titanic Survival Prediction</title>
+</head>
+<body>
+    <h2>Enter Passenger Details</h2>
+    <form action="/predict" method="post">
+        Pclass (1,2,3): <input type="text" name="Pclass"><br>
+        Sex (male/female): <input type="text" name="Sex"><br>
+        Age: <input type="text" name="Age"><br>
+        Fare: <input type="text" name="Fare"><br>
+        Embarked (C/Q/S): <input type="text" name="Embarked"><br>
+        <input type="submit" value="Predict">
+    </form>
+    <h3>{{ prediction_text }}</h3>
+</body>
+</html>
